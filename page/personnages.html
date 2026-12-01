@@ -83,7 +83,7 @@
                 <p>
                     Vous pouvez proposer, ici, des idées de personnages. Si vous voulez modifier un personnage : yannsorelpailhes@gmail.com.
                     Joignez votre identifiant pour justifier que c'est bien vous. Vous inventez vous-même votre identifiant en créant un personnage,
-                    essayez de garder le même pour chaque personnage.
+                    essayez de garder le même pour chaque personnage. Celui-ci fera également office de signature en bas de la section de votre personnage.
                 </p>
                 <style>
                     #formProposition input, #formProposition textarea {
@@ -110,16 +110,16 @@
                     }
                 </style>
                 <form id="formProposition">
-                    <input type="text" placeholder="Votre identifiant personnel choisi" id="idCreator" required>
-                    <input type="text" placeholder="Nom du Personnage" id="nomCreator" required>
-                    <input type="text" placeholder="Race" id="raceCreator">
-                    <input type="text" placeholder="Sexe" id="sexeCreator">
-                    <input type="text" placeholder="Statut (Vivant/Mort/autre)" id="statutCreator">
+                    <input type="text" placeholder="Votre identifiant personnel choisi qui fera office de signature sur le site." id="idCreator" required>
+                    <input type="text" placeholder="Nom(s) et Prénom(s) du Personnage" id="nomCreator" required>
+                    <input type="text" placeholder="Race (Vous trouez pas le cul, inventez !)" id="raceCreator">
+                    <input type="text" placeholder="Sexe (Homme/Femme/Autre)" id="sexeCreator">
+                    <input type="text" placeholder="Statut (Vivant/Mort/Autre)" id="statutCreator">
                     <input type="text" placeholder="Âge" id="ageCreator">
                     <input type="text" placeholder="Fonction/Métier" id="fonctionCreator">
-                    <input type="text" placeholder="Lieu de vie" id="lieuCreator">
-                    <input type="text" placeholder="Richesse" id="richesseCreator">
-                    <textarea placeholder="Description du personnage" id="descCreator" rows="4" required></textarea>
+                    <input type="text" placeholder="Lieu de vie (Vous pouvez aussi inventer)" id="lieuCreator">
+                    <input type="text" placeholder="Richesse (Pas une valeur mais un adjectif)" id="richesseCreator">
+                    <textarea placeholder="Description du personnage et de son histoire" id="descCreator" rows="4" required></textarea>
                     <button type="submit" id="btnEnvoyer">Envoyer la proposition</button>
                 </form>
                 <p id="messageRetour" style="font-weight: bold;"></p>

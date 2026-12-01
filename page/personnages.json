@@ -128,5 +128,61 @@
         "richesse": "Riche",
         "lieu": "Haut-Argent",
         "desc": ""
+    },
+    {
+        "id": "zahir-narjiah",
+        "menu": "Zāhir Nārjiah",
+        "nom": "Zāhir Nārjiah",
+        "race": "Elfe noir",
+        "sexe": "Homme",
+        "statut": "Vivant",
+        "age": "104 (1517-1621)",
+        "fonction": "Marchand et chercheur",
+        "lieu": "Valerr dans le Thrakan",
+        "richesse": "Riche",
+        "desc": "De son vivant, Zāhir a fait de longues études dans la Ville-Haute de Valerr. Ces études lui ont permis de grimper dans la hiérarchie et de devenir un aristocrate notamment grâce aux sciences et aux commerces. Il a malheureusement fait l'erreur de faire confiance a des hommes avides de pouvoir prêts à tout pour prendre en pouvoir, cela a causé sa perte. Il a été trahis par un groupe de marchand et s'est rendu complice du meurtre d'un aristocrate qu'il ne connaissait pas. Jeté en prison pour 20 ans, sa haine des magouilles de la haute société a grandie au point qu'aujourd'hui, il est habité par un esprit vengeur ayant juré d'anéantir les aristocrates malveillants et d'instaurer un Nouvel Ordre plus juste et plus équitable. L'usage du terme Nouvel Ordre est volontaire et permet de comprendre qu'il l'a rejoins. Son esprit vengeur reste sous forme matériel à travers l'apparence d'une longue épée de près de 4 mètres nommée le Ṣayf (comme le fameux esprit)\n\nApparence : Zahir est plutôt grand, environ 1m96 et fin. Il a le teint halé, les cheveux noirs et ondulées et des yeux rouges. Son charisme se dégage comme une aura lumineuse malgré un calme à toute épreuve. Ses vêtements gardent un style aristocrate : costumes trois pièces souvent rouges bordeau.",
+        "creator": "Bayonnetta et Yann Sorel--Pailhes"
+    },
+    {
+        "id": "eric-le-crayon",
+        "menu": "Eric le Crayon",
+        "nom": "Eric le Crayon",
+        "race": "Humain",
+        "sexe": "Homme",
+        "statut": "Vivant",
+        "age": "68 (1553-1621)",
+        "fonction": "Politicien",
+        "lieu": "Ismale",
+        "richesse": "Aisé",
+        "desc": "Eric se reconnait notamment par son nez proéminent, son front dégarni sur les tempes et un œil borgne. Il est le chef du parti politique \"Récupération\", un parti situé à l'extrême droite ayant gagné les dernières élections présidentielles d'Ismale. Il est donc le président de cette république actuellement (1620 jusqu'à 1629). Eric avait également gagné les élections précédentes, il en est à son 2e mandat consécutif.",
+        "creator": "Lharicot"
+    },
+    {
+        "id": "solveig-eldrwen",
+        "menu": "Solveig eldrwen",
+        "nom": "Solveig eldrwen",
+        "race": "Firbolg",
+        "sexe": "Homme",
+        "statut": "Vivant",
+        "age": "47 (1574-1621)",
+        "fonction": "Guerrier, Gardien et Forgeron",
+        "lieu": "Eldrheim (Terres de Khar)",
+        "richesse": "Modeste",
+        "desc": "Brute 1m80. Il est chasseur de primes",
+        "creator": "Bayonnetta"
+    },
+    {
+        "id": "yann-lenain",
+        "menu": "Yann Lenain",
+        "nom": "Yann Lenain",
+        "race": "Nain",
+        "sexe": "Homme",
+        "statut": "Vivant",
+        "age": "67 (1554-1621)",
+        "fonction": "Forgeron à ses heures perdues, il est maintenant retraité.",
+        "lieu": "C'est un vagabond.",
+        "richesse": "Richissime",
+        "desc": "On ne sait quasiment rien de lui, il se balade dans Fêderim et donne de l'or aux passants.",
+        "creator": "Toi"
     }
 ]
